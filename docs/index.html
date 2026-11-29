@@ -7,6 +7,8 @@
   <title>NotePic OSS · Markdown 图片自动上阿里云 OSS</title>
   <meta name="description"
     content="NotePic OSS 把 Markdown / MDX / HTML 里的本地图片自动上传到阿里云 OSS，压缩、去重、原地改链接。提供命令行工具和已上架 Obsidian 官方插件库的插件两种形态。">
+  <meta name="ga4-measurement-id" content="G-8CCHBNMMG7">
+  <script src="analytics.js" defer></script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -35,9 +37,11 @@
         <span class="sep">/</span>
         <span class="hide-sm">Aliyun OSS</span>
         <span class="sep hide-sm">/</span>
-        <a href="https://community.obsidian.md/plugins/notepic-oss" target="_blank" rel="noopener">Obsidian ↗</a>
+        <a href="https://community.obsidian.md/plugins/notepic-oss" data-analytics-event="click_obsidian"
+          target="_blank" rel="noopener">Obsidian ↗</a>
         <span class="sep">/</span>
-        <a href="https://github.com/Luhui-Dev/NotePic-OSS" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/Luhui-Dev/NotePic-OSS" data-analytics-event="click_github"
+          target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
     </div>
   </header>
@@ -208,7 +212,8 @@
           <h3 class="path-title">命令行工具</h3>
           <p class="path-desc">在终端处理 <code>.md</code> / <code>.mdx</code> / <code>.html</code>，适合批量、CI、博客发布流程。</p>
           <pre class="path-sample" aria-label="示例命令"><span class="prompt">$</span> notepic-oss article.md --env-file .env</pre>
-          <a class="btn btn-primary" href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装" target="_blank" rel="noopener">
+          <a class="btn btn-primary" href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装"
+            data-analytics-event="click_cli" target="_blank" rel="noopener">
             <span>查看 CLI 安装说明</span>
             <span class="btn-arrow" aria-hidden="true">→</span>
           </a>
@@ -231,13 +236,13 @@
           <pre class="path-sample" aria-label="安装路径">Community plugins
 → Browse
 → 搜索 <em>NotePic OSS</em></pre>
-          <a class="btn btn-primary" href="https://community.obsidian.md/plugins/notepic-oss" target="_blank"
-            rel="noopener">
+          <a class="btn btn-primary" href="https://community.obsidian.md/plugins/notepic-oss"
+            data-analytics-event="click_obsidian" target="_blank" rel="noopener">
             <span>前往官方插件页</span>
             <span class="btn-arrow" aria-hidden="true">→</span>
           </a>
-          <a class="link-secondary" href="https://github.com/Luhui-Dev/NotePic-OSS-Obsidian" target="_blank"
-            rel="noopener">
+          <a class="link-secondary" href="https://github.com/Luhui-Dev/NotePic-OSS-Obsidian"
+            data-analytics-event="click_obsidian" target="_blank" rel="noopener">
             查看插件 README →
           </a>
         </article>
@@ -337,7 +342,8 @@
       <header class="section-head">
         <span class="section-no">04 / 04</span>
         <h2 class="section-title">快速开始</h2>
-        <p class="section-deck">通过 <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装">CLI 安装说明</a>安装工具，再配置并处理文档。</p>
+        <p class="section-deck">通过 <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装"
+            data-analytics-event="click_cli">CLI 安装说明</a>安装工具，再配置并处理文档。</p>
       </header>
 
       <div class="terminal" role="group" aria-label="终端示例">
@@ -370,7 +376,8 @@
 
       <p class="quickstart-note">
         需要先在 <code>.env</code> 里配置阿里云 OSS 凭证 —— 完整说明见
-        <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#配置" target="_blank" rel="noopener">CLI 配置说明 ↗</a>
+        <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#配置" data-analytics-event="click_cli"
+          target="_blank" rel="noopener">CLI 配置说明 ↗</a>
       </p>
     </section>
 
@@ -396,9 +403,10 @@
       </div>
       <div class="foot-col">
         <span class="foot-label">FIND</span>
-        <p><a href="https://community.obsidian.md/plugins/notepic-oss" target="_blank" rel="noopener">Obsidian ↗</a></p>
-        <p class="foot-mute"><a href="https://github.com/Luhui-Dev/NotePic-OSS/issues" target="_blank"
-            rel="noopener">Issues ↗</a></p>
+        <p><a href="https://community.obsidian.md/plugins/notepic-oss" data-analytics-event="click_obsidian"
+            target="_blank" rel="noopener">Obsidian ↗</a></p>
+        <p class="foot-mute"><a href="https://github.com/Luhui-Dev/NotePic-OSS/issues"
+            data-analytics-event="click_github" target="_blank" rel="noopener">Issues ↗</a></p>
       </div>
     </div>
     <p class="foot-tag">献给所有受够图床失效的写作者。</p>

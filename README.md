@@ -57,6 +57,15 @@ CLI 从环境变量读取配置；Obsidian 插件从插件设置页读取配置�
 
 建议为 NotePic OSS 创建专属 RAM 子账号，并把权限限制到目标 Bucket 的对象读写范围。不要把 AccessKey 提交到 Git。
 
+## 官网数据统计
+
+官网通过 Google 标签将数据发送到 GA4 的 NotePic Web 数据流。衡量 ID 配置在 `docs/index.html` 的 `ga4-measurement-id`。留空时页面不会加载 Google 标签或上报数据。
+
+- **访问量与来源** · 在 GA4 查看页面浏览量、用户数和会话数，在「流量获取」查看会话来源 / 媒介。可给站外推广链接加 `utm_source`、`utm_medium` 和 `utm_campaign`。
+- **入口点击** · 在「事件」查看 `click_cli`（CLI 安装与配置）、`click_obsidian`（社区插件页与插件仓库）、`click_github`（主仓与 Issues）。这三个事件分别统计对应入口。GA4 增强型衡量的通用 `click` 可单独查看。
+
+部署后访问官网，依次点击三个入口，在 GA4「实时」或 Tag Assistant 确认 `page_view` 和三个点击事件。 [Google 标签验证说明](https://developers.google.com/tag-platform/gtagjs#verify)
+
 ## License
 
 MIT

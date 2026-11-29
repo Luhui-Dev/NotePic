@@ -207,10 +207,9 @@
           </svg>
           <h3 class="path-title">命令行工具</h3>
           <p class="path-desc">在终端处理 <code>.md</code> / <code>.mdx</code> / <code>.html</code>，适合批量、CI、博客发布流程。</p>
-          <pre class="path-sample" aria-label="示例命令"><span class="prompt">$</span> pip install notepic-oss
-<span class="prompt">$</span> notepic-oss article.md -i</pre>
-          <a class="btn btn-primary" href="https://github.com/Luhui-Dev/NotePic-OSS" target="_blank" rel="noopener">
-            <span>前往 GitHub 仓库</span>
+          <pre class="path-sample" aria-label="示例命令"><span class="prompt">$</span> notepic-oss article.md --env-file .env</pre>
+          <a class="btn btn-primary" href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装" target="_blank" rel="noopener">
+            <span>查看 CLI 安装说明</span>
             <span class="btn-arrow" aria-hidden="true">→</span>
           </a>
         </article>
@@ -315,7 +314,7 @@
             <circle cx="30" cy="30" r="10" />
           </svg>
           <h3>高质量压缩</h3>
-          <p>JPEG 渐进 q85、PNG 无损、WebP method=6；GIF / SVG 原样保留。</p>
+          <p>支持 JPEG、PNG 和 WebP 压缩，保留 GIF、SVG 和动画图。</p>
         </li>
         <li class="feature">
           <span class="feature-code">F.05</span>
@@ -324,7 +323,7 @@
             <circle cx="38" cy="30" r="10" fill="none" stroke="currentColor" stroke-width="1.2" />
           </svg>
           <h3>内容哈希去重</h3>
-          <p>SHA-256 命名 —— 同一张图永不重复上传，跨文件共享。</p>
+          <p>使用 SHA-256 命名，在同一 Bucket 和前缀下复用内容相同的对象。</p>
         </li>
         <li class="feature feature-empty" aria-hidden="true">
           <span class="feature-code">F.0X</span>
@@ -338,7 +337,7 @@
       <header class="section-head">
         <span class="section-no">04 / 04</span>
         <h2 class="section-title">快速开始</h2>
-        <p class="section-deck">三行命令，从写完到发布。</p>
+        <p class="section-deck">通过 <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#安装">CLI 安装说明</a>安装工具，再配置并处理文档。</p>
       </header>
 
       <div class="terminal" role="group" aria-label="终端示例">
@@ -350,16 +349,7 @@
         </div>
 
         <div class="term-line">
-          <span class="term-comment"># 1. 安装</span>
-        </div>
-        <div class="term-line">
-          <span class="prompt">$</span>
-          <code id="cmd-1">pip install notepic-oss</code>
-          <button class="copy-btn" type="button" data-copy-target="cmd-1" aria-label="复制：安装命令">复制</button>
-        </div>
-
-        <div class="term-line">
-          <span class="term-comment"># 2. 处理文件，输出 article.oss.md</span>
+          <span class="term-comment"># 处理文件，输出 article.oss.md</span>
         </div>
         <div class="term-line">
           <span class="prompt">$</span>
@@ -368,7 +358,7 @@
         </div>
 
         <div class="term-line">
-          <span class="term-comment"># 3. 原地覆盖</span>
+          <span class="term-comment"># 也可原地覆盖</span>
         </div>
         <div class="term-line">
           <span class="prompt">$</span>
@@ -380,7 +370,7 @@
 
       <p class="quickstart-note">
         需要先在 <code>.env</code> 里配置阿里云 OSS 凭证 —— 完整说明见
-        <a href="https://github.com/Luhui-Dev/NotePic-OSS#readme" target="_blank" rel="noopener">仓库 README ↗</a>
+        <a href="https://github.com/Luhui-Dev/NotePic-OSS-CLI#配置" target="_blank" rel="noopener">CLI 配置说明 ↗</a>
       </p>
     </section>
 

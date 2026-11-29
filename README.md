@@ -10,6 +10,8 @@ NotePic OSS 是一组面向写作者和知识库维护者的图片上传工具�
 
 这个仓库是 NotePic OSS 的产品入口和文档首页。拆分后的源码、发布包和安装说明分别维护在独立仓库中。
 
+官网由 GitHub Pages 从 `main` 分支的 `docs/` 目录发布。[访问 NotePic OSS 官网](https://luhuidev.com/NotePic-OSS/)
+
 ## 项目矩阵
 
 | 项目                 | 仓库                                                                                | 适合场景                                                     | 入口          |

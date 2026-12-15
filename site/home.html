@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="{{lang}}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="https://luhuidev.com/NotePic/{{subdir}}" />
+    <link rel="alternate" hreflang="en" href="https://luhuidev.com/NotePic/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://luhuidev.com/NotePic/zh/" />
+    <link rel="alternate" hreflang="x-default" href="https://luhuidev.com/NotePic/" />
+    <meta property="og:title" content="{{social}}" />
+    <meta property="og:description" content="{{teaser}}" />
+    <meta property="og:image" content="https://luhuidev.com/NotePic/media/open-graph-1200x630.png" />
+    <meta property="og:url" content="https://luhuidev.com/NotePic/{{subdir}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="ga4-measurement-id" content="G-8CCHBNMMG7" />
+    <link rel="icon" type="image/svg+xml" href="{{root}}favicon.svg" />
+    <link rel="icon" type="image/svg+xml" sizes="32x32" href="{{root}}media/icon-brand.svg" />
+    <link rel="apple-touch-icon" href="{{root}}media/icon-brand-180.png" />
+    <link rel="stylesheet" href="{{root}}style.css" />
+    <link rel="stylesheet" href="{{root}}language.css" />
+    <script src="{{root}}language.js" defer></script>
+    <script src="{{root}}site.js" defer></script>
+    <script src="{{root}}analytics.js" defer></script>
+  </head>
+  <body id="top">
+    <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12" /></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7" /></symbol>
+      <symbol id="play" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M6 4.7A1.6 1.6 0 0 1 8.4 3.3l12 7.3a1.65 1.65 0 0 1 0 2.8l-12 7.3A1.6 1.6 0 0 1 6 19.3Z"
+        />
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+    </svg>
+    <header>
+      <div class="wrap bar">
+        <a href="#top" aria-label="{{home}}"
+          ><img width="160" height="48" src="{{root}}media/header-light-320x96.png" alt="NotePic"
+        /></a>
+        <nav id="nav" aria-label="{{navigation}}">
+          <a href="#obsidian">{{plugin}}</a>
+          <a href="#cli">{{cli}}</a>
+          <a href="{{root}}help/{{subdir}}">{{navDocs}}</a>
+        </nav>
+        {{languagePicker}}
+        <a class="btn github" aria-label="{{watch}}" href="#watch"
+          ><img src="{{root}}media/github.svg" width="19" height="19" alt="" /><span>{{watch}}</span
+          ><span class="compact">GitHub</span></a
+        >
+        <button class="menu" aria-label="{{menu}}" aria-expanded="false" aria-controls="nav">
+          <svg class="icon" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div class="paper">
+        <section class="wrap hero" aria-labelledby="pitch">
+          <div class="intro">
+            <div class="label">{{label}}</div>
+            <h1 id="pitch">
+              {{headline}}<br />{{with}}
+              <img src="{{root}}media/wordmark-light.svg" width="320" height="120" alt="NotePic" />
+            </h1>
+            <p>{{intro}}</p>
+            <div class="actions">
+              <a
+                class="btn primary"
+                href="obsidian://show-plugin?id=notepic-oss"
+                data-analytics-event="click_obsidian"
+                ><img src="{{root}}media/obsidian.svg" width="21" height="21" alt="" />{{open}}</a
+              >
+              <a class="btn secondary" href="{{root}}films/{{filmDir}}concept.mp4" data-film="concept"
+                ><svg class="icon"><use href="#play" /></svg>{{demo}}</a
+              >
+            </div>
+            <p class="fallback">
+              <a
+                href="https://community.obsidian.md/plugins/notepic-oss"
+                data-analytics-event="click_obsidian"
+                target="_blank"
+                rel="noopener"
+                >{{listing}}<svg class="icon"><use href="#external" /></svg
+              ></a>
+            </p>
+          </div>
+          <div class="art" aria-hidden="true">
+            <div class="artwork">
+              <div class="sheet"><b>M↓</b><i></i><i></i><i></i><i></i></div>
+              <div class="polaroid"><div class="photo sea"></div></div>
+              <div class="folder">
+                <img
+                  class="hero-image"
+                  src="{{root}}media/folder.webp"
+                  fetchpriority="high"
+                  width="1536"
+                  height="1024"
+                  alt=""
+                />
+                <img class="signature" src="{{root}}media/n.svg" width="100" height="100" alt="" />
+              </div>
+              <div class="tile crystal"><img src="{{root}}media/obsidian-color.svg" alt="" /></div>
+              <div class="tile shell">
+                <svg
+                  viewBox="0 0 56 48"
+                  fill="none"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="5.8"
+                >
+                  <path d="m7 8 15 15L7 38" stroke="#faf0e4" />
+                  <path d="M28 38h20" stroke="#ff7256" />
+                </svg>
+              </div>
+              <svg
+                class="marks"
+                viewBox="0 0 640 510"
+                fill="none"
+                stroke="#e64d35"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  stroke-width="4"
+                  d="M108 103q-23 2-23-17t20-19c4-34 54-39 62 0 31-5 37 36 8 36h-20M116 85l14-14 13 13m-13-13v37"
+                />
+                <path
+                  stroke-width="2.6"
+                  stroke-dasharray="6 9"
+                  d="M130 120c-1 51-89 53-88 10 1-31 38-20 28 20-9 36-57 48-27 100"
+                />
+                <path stroke-width="3.8" d="m28 246 18 9 2-21M572 150l18-33m-6 44 32-17m-28 33 22 1" />
+                <path stroke-width="4.8" d="m240 468-13 20m31-13-4 17m-31-33-20 11" />
+              </svg>
+            </div>
+          </div>
+        </section>
+        <section class="wrap providers" aria-label="{{providers}}">
+          <h2>{{storage}}</h2>
+          <div class="services">
+            <a href="{{root}}help/{{subdir}}#/storage?id=aws"
+              ><img alt="" src="{{root}}media/aws-color.svg" />Amazon S3</a
+            >
+            <a href="{{root}}help/{{subdir}}#/storage?id=aliyun"
+              ><img alt="" src="{{root}}media/alibabacloud-color.svg" />{{aliyun}}</a
+            >
+            <a href="{{root}}help/{{subdir}}#/storage?id=tencent"
+              ><img alt="" src="{{root}}media/tencentcloud-color.svg" />{{tencent}}</a
+            >
+            <a href="{{root}}help/{{subdir}}#/storage?id=cloudflare"
+              ><img alt="" src="{{root}}media/cloudflare-color.svg" />Cloudflare R2</a
+            >
+            <a href="{{root}}help/{{subdir}}#/storage?id=volcengine"
+              ><img alt="" src="{{root}}media/volcengine-color.svg" />{{volcano}}</a
+            >
+            <a href="{{root}}help/{{subdir}}#/storage?id=backblaze"
+              ><img alt="" src="{{root}}media/backblaze-color.svg" />Backblaze B2</a
+            >
+          </div>
+        </section>
+      </div>
+      <section id="obsidian" class="wrap product">
+        <div>
+          <div class="label">NotePic for Obsidian</div>
+          <h2>{{obsidianTitle}}</h2>
+          <div class="features">
+            <details open name="feature">
+              <summary>{{resize}}</summary>
+              <p>{{resizeBody}}</p>
+            </details>
+            <details name="feature">
+              <summary>{{backup}}</summary>
+              <p>{{backupBody}}</p>
+            </details>
+            <details name="feature">
+              <summary>{{cleanup}}</summary>
+              <p>{{cleanupBody}}</p>
+            </details>
+          </div>
+          <div class="links">
+            <a href="{{root}}help/{{subdir}}#/obsidian" data-analytics-event="click_obsidian"
+              >{{guide}} <svg class="icon"><use href="#arrow" /></svg
+            ></a>
+            <a href="{{root}}films/{{filmDir}}obsidian.mp4" data-film="obsidian"
+              ><svg class="icon"><use href="#play" /></svg>{{demo}}</a
+            >
+          </div>
+        </div>
+        <div class="demo">
+          <div class="note">
+            <div class="crumb">
+              <img width="20" height="20" src="{{root}}media/obsidian-color.svg" alt="" />{{notePath}}
+            </div>
+            <strong>{{sample}}</strong>
+            <div class="photo mountain" role="img" aria-label="{{mountain}}"></div>
+            <div class="tools">
+              <input type="range" min="35" max="100" value="78" aria-label="{{width}}" />
+              <output>78%</output>
+              <button aria-label="{{left}}" aria-pressed="false">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M3 5h18M3 12h12M3 19h16" /></svg>
+              </button>
+              <button aria-label="{{center}}" aria-pressed="true">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M3 5h18M6 12h12M4 19h16" /></svg>
+              </button>
+              <button aria-label="{{right}}" aria-pressed="false">
+                <svg class="icon" viewBox="0 0 24 24"><path d="M3 5h18M9 12h12M5 19h16" /></svg>
+              </button>
+            </div>
+          </div>
+          <figure hidden>
+            <img
+              src="{{root}}media/current-note-upload{{shot}}.webp"
+              alt="{{uploadImage}}"
+              loading="lazy"
+            />
+            <figcaption>{{keepOriginal}}</figcaption>
+          </figure>
+          <figure hidden>
+            <img src="{{root}}media/vault-cleanup{{shot}}.webp" alt="{{unusedImage}}" loading="lazy" />
+            <figcaption>{{expand}}</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="cli" class="paper">
+        <div class="wrap product">
+          <div class="terminal">
+            <div class="term-title"><i></i><i></i><i></i><span>NotePic CLI</span></div>
+            <div class="commands" role="group" aria-label="{{example}}">
+              <button aria-pressed="true">{{preview}}</button>
+              <button aria-pressed="false">{{test}}</button>
+              <button aria-pressed="false">{{upload}}</button>
+            </div>
+            <div class="prompt">
+              <code id="cmd">notepic up travel.md --env-file .env --dry-run</code
+              ><button id="copy" aria-live="polite">{{copy}}</button>
+            </div>
+            <pre id="result" aria-live="polite">
+{{previewHint}}
+
+✓ ./travel.webp
+  590.4 KB → 307.2 KB  (-48%)
+
+→ https://cdn.example.org/925d875a464186b392a32ada.webp</pre
+            >
+          </div>
+          <div>
+            <div class="label">NotePic CLI</div>
+            <h2>{{cliTitle}}</h2>
+            <p>{{cliBody}}</p>
+            <p>{{formats}}</p>
+            <div class="links">
+              <a href="{{root}}help/{{subdir}}#/cli" data-analytics-event="click_cli"
+                >{{reference}}<svg class="icon"><use href="#arrow" /></svg
+              ></a>
+              <a href="{{root}}films/{{filmDir}}cli.mp4" data-film="cli"
+                ><svg class="icon"><use href="#play" /></svg>{{demo}}</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap product learn">
+        <div>
+          <div class="label">{{docs}}</div>
+          <h2>NotePic 101</h2>
+          <p>{{start}}</p>
+          <a class="btn secondary" href="{{root}}help/{{subdir}}"
+            >{{allDocs}}<svg class="icon"><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="directory">
+          <a href="{{root}}help/{{subdir}}#/obsidian">{{first}}</a>
+          <a href="{{root}}help/{{subdir}}#/cli">{{dryRun}}</a>
+          <a href="{{root}}help/{{subdir}}#/storage">{{connect}}</a>
+          <a href="{{root}}help/{{subdir}}#/formats">{{supported}}</a>
+        </div>
+      </section>
+      <section id="watch">
+        <div class="wrap">
+          <h2>{{releases}}</h2>
+          <p>{{watchGuide}}<br />{{choose}} <b>Watch → Custom → Releases</b> {{save}}</p>
+          <div class="actions">
+            <a
+              class="btn"
+              href="https://github.com/Luhui-Dev/NotePic-Obsidian"
+              data-analytics-event="click_obsidian"
+              target="_blank"
+              rel="noopener"
+              ><img src="{{root}}media/github.svg" alt="" width="20" height="20" />NotePic for Obsidian
+              <svg class="icon"><use href="#external" /></svg
+            ></a>
+            <a
+              class="btn"
+              href="https://github.com/Luhui-Dev/NotePic-CLI"
+              data-analytics-event="click_cli"
+              target="_blank"
+              rel="noopener"
+              ><img src="{{root}}media/github.svg" alt="" width="20" height="20" />NotePic CLI
+              <svg class="icon"><use href="#external" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a href="#top"
+        ><img src="{{root}}media/header-light-320x96.png" width="160" height="48" alt="{{home}}"
+      /></a>
+      <span>© <a href="https://luhuidev.com">Luhui Dev</a> · MIT</span>
+      <a href="{{root}}help/{{subdir}}">NotePic 101</a>
+      <a href="https://github.com/Luhui-Dev/NotePic/issues" data-analytics-event="click_github"
+        >{{feedback}}</a
+      >
+      <a href="https://github.com/Luhui-Dev/NotePic" data-analytics-event="click_github"
+        >GitHub <svg class="icon"><use href="#external" /></svg
+      ></a>
+    </footer>
+    <dialog id="films" aria-label="{{player}}">
+      <div class="player-head">
+        <img width="160" height="48" alt="NotePic" src="{{root}}media/header-dark-320x96.png" /><button
+          aria-label="{{close}}"
+          autofocus
+        >
+          <svg class="icon"><use href="#close" /></svg>
+        </button>
+      </div>
+      <video controls playsinline preload="none" aria-label="{{player}}"></video>
+      <div class="playlist">
+        <a data-film="concept" href="{{root}}films/{{filmDir}}concept.mp4">{{concept}}</a>
+        <a data-film="obsidian" href="{{root}}films/{{filmDir}}obsidian.mp4">Obsidian</a>
+        <a data-film="cli" href="{{root}}films/{{filmDir}}cli.mp4">CLI</a>
+      </div>
+    </dialog>
+  </body>
+</html>

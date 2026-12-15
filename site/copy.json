@@ -1,0 +1,282 @@
+{
+  "title": {
+    "en": "NotePic · Open-source image management for notes and articles",
+    "zh": "NotePic · 为笔记和文章而生的开源图片管理工具"
+  },
+  "description": {
+    "en": "Manage images in Obsidian or use the CLI to compress, deduplicate and upload images in Markdown, MDX and HTML. Work locally or with S3-compatible storage.",
+    "zh": "用 NotePic 在 Obsidian 中调整配图、保存外链、清理附件，或用 CLI 为 Markdown、MDX 和 HTML 压缩上传图片、自动换链。支持本地图片与 S3 兼容存储。"
+  },
+  "social": {
+    "en": "NotePic · Image management for writers",
+    "zh": "NotePic · 图片管理，交给 NotePic"
+  },
+  "teaser": {
+    "en": "Organize images in Obsidian and publish from the command line, with local files or your own cloud storage.",
+    "zh": "在 Obsidian 里整理，用命令行发布。从本地笔记到云端图床，管理每一张配图。"
+  },
+  "home": {
+    "en": "NotePic home",
+    "zh": "NotePic 首页"
+  },
+  "navigation": {
+    "en": "Main navigation",
+    "zh": "主导航"
+  },
+  "plugin": {
+    "en": "Obsidian Plugin",
+    "zh": "Obsidian 插件"
+  },
+  "cli": {
+    "en": "CLI Tools",
+    "zh": "CLI 工具"
+  },
+  "watch": {
+    "en": "Watch releases",
+    "zh": "GitHub 订阅更新"
+  },
+  "menu": {
+    "en": "Open navigation",
+    "zh": "展开导航"
+  },
+  "label": {
+    "en": "Open-source image management",
+    "zh": "开源图片管理工具"
+  },
+  "headline": {
+    "en": "Manage images",
+    "zh": "图片管理，"
+  },
+  "with": {
+    "en": "with",
+    "zh": "交给"
+  },
+  "intro": {
+    "en": "Resize, organize and back up images as you write. When you publish, upload them to your own cloud storage and update links in one step.",
+    "zh": "在笔记里排版、整理和备份图片。发布时一键上传到自己的图床，自动替换文中的链接。"
+  },
+  "open": {
+    "en": "Open in Obsidian",
+    "zh": "在 Obsidian 中打开"
+  },
+  "listing": {
+    "en": "Obsidian plugin directory",
+    "zh": "Obsidian 插件市场"
+  },
+  "providers": {
+    "en": "Storage providers",
+    "zh": "支持的存储服务"
+  },
+  "storage": {
+    "en": "Works with your S3-compatible storage",
+    "zh": "支持主流对象存储及自定义 S3 兼容服务"
+  },
+  "aliyun": {
+    "en": "Alibaba Cloud OSS",
+    "zh": "阿里云 OSS"
+  },
+  "tencent": {
+    "en": "Tencent COS",
+    "zh": "腾讯云 COS"
+  },
+  "volcano": {
+    "en": "Volcengine TOS",
+    "zh": "火山引擎 TOS"
+  },
+  "obsidianTitle": {
+    "en": "Edit images as you write.",
+    "zh": "写笔记时，顺手理好图。"
+  },
+  "resize": {
+    "en": "Resize and align",
+    "zh": "调整尺寸与对齐"
+  },
+  "resizeBody": {
+    "en": "Hover over an image in Live Preview to resize it. Place it on its own line to change alignment. The original file stays intact.",
+    "zh": "实时预览中，悬停即可缩放图片或指定宽度。独占一行的图片还能左对齐、居中或右对齐，原图保持不变。"
+  },
+  "backup": {
+    "en": "Save copies and upload images",
+    "zh": "保存外链与上传配图"
+  },
+  "backupBody": {
+    "en": "Download linked images without changing the note. Upload selected files to your bucket and update their links, or enable automatic uploads on paste.",
+    "zh": "勾选图片下载到本地，保留原文链接。也可以上传到自己的存储桶，成功后自动换链，或开启粘贴时自动上传。"
+  },
+  "cleanup": {
+    "en": "Find unused attachments",
+    "zh": "检查引用与清理附件"
+  },
+  "cleanupBody": {
+    "en": "See file sizes and references across notes, Canvas and Bases. Check for uses outside the vault before deleting files.",
+    "zh": "按文件夹查看图片大小和引用来源，扫描笔记、Canvas 白板和 Bases 数据库。清理闲置图片前，再核对库外用途。"
+  },
+  "guide": {
+    "en": "Plugin guide",
+    "zh": "插件使用指南"
+  },
+  "notePath": {
+    "en": "Travel notes / Alpine journal.md",
+    "zh": "旅行随笔　/　山间日记.md"
+  },
+  "sample": {
+    "en": "Alpine journal",
+    "zh": "山间日记"
+  },
+  "mountain": {
+    "en": "Sunlight on a snowy peak",
+    "zh": "日光照在雪山上"
+  },
+  "width": {
+    "en": "Preview image width",
+    "zh": "预览图片宽度"
+  },
+  "left": {
+    "en": "Align left",
+    "zh": "左对齐"
+  },
+  "center": {
+    "en": "Center",
+    "zh": "居中"
+  },
+  "right": {
+    "en": "Align right",
+    "zh": "右对齐"
+  },
+  "uploadImage": {
+    "en": "Current note with upload and download controls at the bottom right",
+    "zh": "当前笔记面板，上传与下载按钮位于右下角"
+  },
+  "keepOriginal": {
+    "en": "Uncheck “Also delete local files” to keep the originals.",
+    "zh": "要保留原图，请取消勾选「同时删除本地文件」。"
+  },
+  "unusedImage": {
+    "en": "All assets filtered to unreferenced images",
+    "zh": "全部资产面板，按文件夹查看未被引用的图片"
+  },
+  "expand": {
+    "en": "Expand folders to review the images and their sizes.",
+    "zh": "展开文件夹，核对图片内容和占用空间。"
+  },
+  "example": {
+    "en": "Choose a command",
+    "zh": "选择示例命令"
+  },
+  "preview": {
+    "en": "Preview links",
+    "zh": "预览图片链接"
+  },
+  "test": {
+    "en": "Test storage",
+    "zh": "测试存储服务"
+  },
+  "upload": {
+    "en": "Upload images",
+    "zh": "上传图片"
+  },
+  "previewHint": {
+    "en": "Preview new image links without uploading files.",
+    "zh": "预览替换后的图片链接，不上传图片，也不修改原稿。"
+  },
+  "copy": {
+    "en": "Copy",
+    "zh": "复制"
+  },
+  "cliTitle": {
+    "en": "Publish from your terminal.",
+    "zh": "把配图交给发布脚本。"
+  },
+  "cliBody": {
+    "en": "Process images in Markdown, MDX and HTML. Preview links offline, then compress, deduplicate and upload. By default, NotePic writes a copy and keeps your original.",
+    "zh": "给 Markdown、MDX 和 HTML 批量处理配图。先离线预览，再压缩、去重并上传。默认生成文档副本，保留原稿。"
+  },
+  "formats": {
+    "en": "Compress JPEG, PNG and WebP. Preserve GIF, SVG and animated images. AVIF, BMP, TIFF and ICO are supported too.",
+    "zh": "支持 JPEG、PNG、WebP 压缩。GIF、SVG 和动画图片保持原样，还能处理 AVIF、BMP、TIFF 和 ICO。"
+  },
+  "reference": {
+    "en": "CLI setup and commands",
+    "zh": "安装与命令参考"
+  },
+  "docs": {
+    "en": "Documentation",
+    "zh": "文档中心"
+  },
+  "start": {
+    "en": "Start with a note, a terminal or a storage provider.",
+    "zh": "从第一张配图开始，选一条适合你的使用路径。"
+  },
+  "allDocs": {
+    "en": "Browse the docs",
+    "zh": "浏览全部文档"
+  },
+  "first": {
+    "en": "Organize images in your first note",
+    "zh": "在 Obsidian 中整理第一篇笔记"
+  },
+  "dryRun": {
+    "en": "Preview links with the CLI",
+    "zh": "用 CLI 预览图片链接"
+  },
+  "connect": {
+    "en": "Connect your storage bucket",
+    "zh": "连接自己的图床"
+  },
+  "supported": {
+    "en": "See supported file formats",
+    "zh": "查看支持的图片与文档格式"
+  },
+  "releases": {
+    "en": "Get notified about new releases.",
+    "zh": "有新版本时，收到通知。"
+  },
+  "watchGuide": {
+    "en": "The plugin and CLI ship separately. Sign in to GitHub and open either repository.",
+    "zh": "插件与 CLI 独立发版。登录 GitHub，打开想关注的仓库，"
+  },
+  "choose": {
+    "en": "Choose",
+    "zh": "选择"
+  },
+  "save": {
+    "en": "and save.",
+    "zh": "并保存。"
+  },
+  "feedback": {
+    "en": "Report an issue",
+    "zh": "反馈问题"
+  },
+  "player": {
+    "en": "NotePic videos",
+    "zh": "NotePic 宣传片"
+  },
+  "close": {
+    "en": "Close video",
+    "zh": "关闭宣传片"
+  },
+  "concept": {
+    "en": "Overview",
+    "zh": "概念片"
+  },
+  "switchLanguage": {
+    "en": "Language",
+    "zh": "语言"
+  },
+  "navDocs": {
+    "en": "Docs",
+    "zh": "文档"
+  },
+  "demo": {
+    "en": "Demo",
+    "zh": "演示"
+  },
+  "guideDescription": {
+    "en": "Guides to managing images in Obsidian, the NotePic CLI and S3-compatible storage.",
+    "zh": "了解 NotePic 插件、命令行和 S3 兼容存储的用法。"
+  },
+  "loading": {
+    "en": "Loading NotePic 101…",
+    "zh": "正在加载 NotePic 101…"
+  }
+}

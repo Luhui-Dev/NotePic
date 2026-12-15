@@ -1,6 +1,8 @@
 (() => {
   'use strict';
 
+  if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) return;
+
   const measurementId = document.querySelector('meta[name="ga4-measurement-id"]')?.content.trim();
   if (!/^G-[A-Z0-9]+$/.test(measurementId ?? '')) return;
 

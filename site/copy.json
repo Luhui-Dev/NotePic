@@ -183,6 +183,10 @@
     "en": "Copy",
     "zh": "复制"
   },
+  "cliAI": {
+    "en": "Use with AI",
+    "zh": "交给 AI 使用"
+  },
   "cliTitle": {
     "en": "Publish from your terminal.",
     "zh": "把配图交给发布脚本。"

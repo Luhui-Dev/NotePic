@@ -1,5 +1,11 @@
 # NotePic CLI
 
+## Use with AI :id=ai
+
+Copy a prompt into Codex, Claude Code or another assistant with access to your files. It will ask before uploading.
+
+<div class="ai-prompts"></div>
+
 ## Install :id=install
 
 Use Python 3.9 or newer in a virtual environment. Run the following commands to install from source.

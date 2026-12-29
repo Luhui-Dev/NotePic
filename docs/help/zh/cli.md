@@ -1,5 +1,11 @@
 # NotePic CLI
 
+## 交给 AI 使用 :id=ai
+
+复制一条指令，粘贴到 Codex、Claude Code 等能操作本地文件的 AI 助手中。上传前，助手会先和你确认范围。
+
+<div class="ai-prompts"></div>
+
 ## 安装 :id=install
 
 使用 Python 3.9 或更高版本。建议在虚拟环境中执行以下命令，从源码安装。

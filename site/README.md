@@ -50,3 +50,12 @@ npm run render
 - 英文单片在 `docs/films/en/`，中文单片在 `docs/films/`。它们是播放器使用的文件。
 - 英文合辑在 `film/out/en/NotePic.mp4`，中文合辑在 `film/out/NotePic.mp4`。校样、中间文件和合辑仅供本地使用，不占用 Pages 的空间。
 - 只想导出英文 CLI 片段可运行 `npm run render -- CLI --en`。单片导出不会重建合辑。
+
+## 官网数据统计
+
+官网通过 Google 标签将数据发送到 GA4 的 NotePic Web 数据流。衡量 ID 配置在 `site/home.html` 的 `ga4-measurement-id`。留空时页面不会加载 Google 标签或上报数据。
+
+- **访问量与来源** · 在 GA4 查看页面浏览量、用户数和会话数，在「流量获取」查看会话来源 / 媒介。可给站外推广链接加 `utm_source`、`utm_medium` 和 `utm_campaign`。
+- **入口点击** · 在「事件」查看 `click_cli`（CLI 安装与配置）、`click_obsidian`（社区插件页与插件仓库）、`click_github`（主仓与 Issues）。这三个事件分别统计对应入口。GA4 增强型衡量的通用 `click` 可单独查看。
+
+部署后访问官网，依次点击三个入口，在 GA4「实时」或 Tag Assistant 确认 `page_view` 和三个点击事件。 [Google 标签验证说明](https://developers.google.com/tag-platform/gtagjs#verify)

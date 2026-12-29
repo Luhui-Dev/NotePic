@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/header-dark-320x96.png">
+    <img src="docs/media/header-light-320x96.png" width="240" height="72" alt="NotePic">
+  </picture>
+</p>
+
 # NotePic
 
 > Manage images in Obsidian and publish Markdown, MDX and HTML with NotePic CLI.
@@ -16,8 +23,8 @@
 
 | 项目                 | 仓库                                                                                | 适合场景                                                     | 入口          |
 | -------------------- | ----------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------- |
-| NotePic-CLI      | [Luhui-Dev/NotePic-CLI](https://github.com/Luhui-Dev/NotePic-CLI)           | 批量处理 Markdown / MDX / HTML，适合脚本、CI、站点构建流程   | `notepic upload` |
-| NotePic-Obsidian | [Luhui-Dev/NotePic-Obsidian](https://github.com/Luhui-Dev/NotePic-Obsidian) | 笔记配图排版、批量下载、上传和全库引用检查 | Obsidian 插件 |
+| NotePic CLI      | [Luhui-Dev/NotePic-CLI](https://github.com/Luhui-Dev/NotePic-CLI)           | 批量处理 Markdown / MDX / HTML，适合脚本、CI、站点构建流程   | `notepic upload` |
+| NotePic for Obsidian | [Luhui-Dev/NotePic-Obsidian](https://github.com/Luhui-Dev/NotePic-Obsidian) | 笔记配图排版、批量下载、上传和全库引用检查 | Obsidian 插件 |
 
 两个实现共享同一套对象命名约定。
 
@@ -39,9 +46,9 @@
 
 ## 快速选择
 
-如果你要处理一批文章或把图片上传接入发布流水线，用 [NotePic-CLI](https://github.com/Luhui-Dev/NotePic-CLI)。
+如果你要处理一批文章或把图片上传接入发布流水线，用 [NotePic CLI](https://github.com/Luhui-Dev/NotePic-CLI)。
 
-如果你主要在 Obsidian 里写笔记，用 [NotePic-Obsidian](https://github.com/Luhui-Dev/NotePic-Obsidian)，也可以直接打开 [Obsidian 官方插件页](https://community.obsidian.md/plugins/notepic-oss)。
+如果你主要在 Obsidian 里写笔记，用 [NotePic for Obsidian](https://github.com/Luhui-Dev/NotePic-Obsidian)，也可以直接打开 [Obsidian 官方插件页](https://community.obsidian.md/plugins/notepic-oss)。
 
 ## 对象存储配置
 
